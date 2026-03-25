@@ -1,0 +1,2 @@
+# TrashClassifier
+这是一个使用orangepi与Arduino搭建的垃圾分类机器的上位机代码部分
